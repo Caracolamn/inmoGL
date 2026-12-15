@@ -1,1 +1,71 @@
 body{background-image:none;background-color:#39f;color:#fff}.business-container img{height:4rem;display:inline-block;align-items:center;align-content:center;justify-items:center;justify-content:space-around;padding:0 5rem}.business-container{position:relative;top:5rem;display:flex;flex-wrap:wrap;align-items:center;align-content:center;justify-items:center;justify-content:space-around;margin-bottom:4rem}.main-content{max-width:55%;text-align:center}#point{margin-top:6rem;text-align:center}.tag_1{z-index:1}@media only screen and (max-width:460px),(max-width:895px){#map{margin-bottom:2rem;border-radius:0}}@media only screen and (max-width:460px){#map{margin-bottom:2rem;border-radius:0}#point{margin-top:-1rem;text-align:center}.main-content{position:relative;top:2rem}.tag{margin-bottom:1rem}}@media screen and (min-width:7680px){.main-content-XL{max-width:100%}.mapXL-container{width:70%;margin:0 auto}#map-XL{background-color:#cae4fd;display:flex;justify-content:center;justify-items:center;padding:0;min-height:12.5rem;width:70%;margin:0 auto}#map-XL iframe{display:flex;justify-content:center;justify-items:center;width:100%;border-radius:0}}
+
+/* CONTACTO · Acceso a las reseñas de Google (sin widgets ni scripts) */
+.contact-page .google-reviews {
+    box-sizing: border-box;
+    width: min(34rem, calc(100% - 2rem));
+    min-width: 0;
+    margin: 2rem auto 6rem;
+    padding: 1.8rem 1.5rem 1.5rem;
+    background: #fff;
+    border: 1px solid rgba(51, 153, 255, .26);
+    border-radius: 1rem;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .06);
+    color: #171717;
+    text-align: center;
+}
+.contact-page .google-reviews h2 {
+    margin: 0 0 1.25rem;
+    color: #171717;
+    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    font-weight: 700;
+    line-height: 1.35;
+}
+.contact-page .google-reviews__button {
+    box-sizing: border-box;
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    padding: .8rem 1.5rem;
+    background: #39f;
+    border: 1px solid #39f;
+    border-radius: .55rem;
+    color: #fff !important;
+    font: inherit;
+    font-size: .92rem;
+    font-weight: 700;
+    letter-spacing: .025em;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease;
+}
+@media (hover: hover) {
+    .contact-page .google-reviews__button:hover {
+        background: #247acb;
+        border-color: #247acb;
+    }
+}
+.contact-page .google-reviews__button:focus-visible {
+    outline: 3px solid #171717;
+    outline-offset: 3px;
+}
+.contact-page .google-reviews__caption {
+    margin: .85rem 0 0;
+    color: #5b6067;
+    font-size: .86rem;
+    line-height: 1.35;
+}
+@media (max-width: 600px) {
+    .contact-page .google-reviews {
+        width: calc(100% - 2rem);
+        margin: 1.5rem auto 6rem;
+        padding: 1.5rem 1rem 1.25rem;
+    }
+    .contact-page .google-reviews__button {
+        width: 100%;
+        max-width: 20rem;
+        padding: .85rem .75rem;
+    }
+}
