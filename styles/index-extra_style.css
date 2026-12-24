@@ -226,61 +226,17 @@ section {
 }
 
 
-/* INMOGL · NIEVE EN PANORAMICA · 2026-12-15
-   Solo en escritorio, sobre el dibujo de Lerma y detras del panel crema.
-   Animacion CSS sin scripts ni cambios en el HTML.
-*/
-@media only screen and (min-width: 991px) {
-    body.home-page::before,
-    body.home-page::after {
-        content: "";
-        position: fixed;
-        inset: 0;
-        z-index: 0;
-        pointer-events: none;
-        background-repeat: repeat;
-        background-color: transparent;
-    }
 
-    /* Copos pequenos, en un plano distante. */
-    body.home-page::before {
-        background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22640%22%20viewBox%3D%220%200%20480%20640%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate(32%2040)%20scale(0.35)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2092)%20scale(0.42)%22%20opacity%3D%220.7%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(289%2025)%20scale(0.45)%22%20opacity%3D%220.75%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(409%20185)%20scale(0.38)%22%20opacity%3D%220.9%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(75%20251)%20scale(0.36)%22%20opacity%3D%220.78%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(215%20338)%20scale(0.53)%22%20opacity%3D%220.82%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(355%20296)%20scale(0.34)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(446%20457)%20scale(0.35)%22%20opacity%3D%220.65%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(130%20509)%20scale(0.52)%22%20opacity%3D%220.9%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(326%20571)%20scale(0.4)%22%20opacity%3D%220.75%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(51%20607)%20scale(0.38)%22%20opacity%3D%220.9%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(295%20428)%20scale(0.43)%22%20opacity%3D%220.85%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(403%2075)%20scale(0.38)%22%20opacity%3D%220.7%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(240%20198)%20scale(0.37)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
-        background-size: 480px 640px;
-        animation: inmogl-nieve-lejana 32s linear infinite;
-    }
-
-    /* Copos de mayor tamano que caen a otra velocidad. */
-    body.home-page::after {
-        background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22760%22%20viewBox%3D%220%200%20640%20760%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate(49%2073)%20scale(0.78)%22%20opacity%3D%220.85%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(209%2020)%20scale(0.62)%22%20opacity%3D%220.75%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(385%20125)%20scale(0.95)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(557%2058)%20scale(0.65)%22%20opacity%3D%220.76%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(111%20244)%20scale(0.8)%22%20opacity%3D%220.82%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(299%20321)%20scale(0.7)%22%20opacity%3D%220.74%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(486%20290)%20scale(0.94)%22%20opacity%3D%220.9%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(615%20435)%20scale(0.73)%22%20opacity%3D%220.85%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(39%20503)%20scale(0.97)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(175%20631)%20scale(0.77)%22%20opacity%3D%220.91%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(370%20580)%20scale(0.65)%22%20opacity%3D%220.74%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(524%20694)%20scale(0.98)%22%20opacity%3D%220.85%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(247%20734)%20scale(0.68)%22%20opacity%3D%220.8%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(590%20185)%20scale(0.72)%22%20opacity%3D%220.86%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(345%20452)%20scale(0.91)%22%20opacity%3D%220.85%22%3E%3Cpath%20d%3D%22M0%20-8V8%20M-7%20-4L7%204%20M-7%204L7%20-4%20M-2%20-6L0%20-4L2%20-6%20M-2%206L0%204L2%206%22%20%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
-        background-size: 640px 760px;
-        animation: inmogl-nieve-cercana 19s linear infinite;
-    }
-
-    /* El panel opaco marfil cubre la nevada: nunca tapa los textos. */
-    body.home-page > #index-frame {
-        position: relative;
-        z-index: 1;
-    }
-
-    /* Cabecera y pie siempre permanecen delante de las capas de nieve. */
-    body.home-page > header,
-    body.home-page > footer {
-        z-index: 10;
-    }
+/* Nieve de portada · DEMO 5. Copos, manto y muñeco, solo en escritorio.
+   El canvas queda encima de la panorámica y detrás de la columna crema. */
+@media (min-width: 991px) {
+  body.home-page > #index-frame { position: relative !important; z-index: 4 !important; }
+  body.home-page > header, body.home-page > footer { z-index: 11 !important; }
 }
-
-@keyframes inmogl-nieve-lejana {
-    from { background-position: 0 0; }
-    to { background-position: 0 640px; }
+body.home-page > #nieve-canvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: 2; pointer-events: none; display: block;
 }
-@keyframes inmogl-nieve-cercana {
-    from { background-position: 0 0; }
-    to { background-position: 0 760px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    body.home-page::before,
-    body.home-page::after {
-        animation: none;
-    }
+@media (max-width: 990px) {
+  body.home-page > #nieve-canvas { display: none; }
 }
